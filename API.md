@@ -21,7 +21,7 @@ All objects can be found in [model](https://github.com/AiAUJI/MapsGUI/tree/maste
 
 The Response API will send a message to any interested party when a marker has been clicked and when a marker has been deleted. In order to get the messages the agent should register himself with type "Listener". A working demo can be found in [DemoListenerBehaviour](https://github.com/AiAUJI/MapsGUI/blob/master/src/agent/DemoListenerBehaviour.java)
 
-| Response | Response | Description |
+| Response | Description |
 |:----------|:--------|
 | Clicked ID | The marker with id ID has been clicked and its information is being displayed. |
 | Deleted ID | The marker with id ID has been deleted from the map. |
