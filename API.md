@@ -1,8 +1,8 @@
 ### API
 
-In order to make the API work, you have to send a message to the Agent with the following contents, there is a fully working demo in [SenderBehaviour](https://github.com/AiAUJI/MapsGUI/blob/master/src/agent/SenderBehaviour.java).
+In order to make the API work, you have to send a message to the Agent with the following contents, there is a fully working demo in [SenderBehaviour](https://github.com/AiAUJI/MapsGUI/blob/master/src/agent/DemoSenderBehaviour.java).
 
-| Ontology   |      Object      |  Response ontology | Description |
+| Content   |      Object      |  Response | Description |
 |:----------|:-------------:|:------:|:--------|
 | drawMarker |  Marker | OK/NOT OK: reason | Draws a given marker in the map. |
 | updateMarker |    Marker   |   OK/NOT OK: reason | NOT IMPLEMENTED |
