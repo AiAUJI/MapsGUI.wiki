@@ -1,6 +1,7 @@
 ### API
 
-In order to make the API work, you have to send a message to the Agent with the following contents, there is a fully working demo in [SenderBehaviour](https://github.com/AiAUJI/MapsGUI/blob/master/src/agent/DemoSenderBehaviour.java).
+## Adding objects to the map
+In order to make the API work, you have to send a message to the Agent with the following contents, there is a fully working demo in [DemoSenderBehaviour](https://github.com/AiAUJI/MapsGUI/blob/master/src/agent/DemoSenderBehaviour.java).
 
 | Content   |      Object      |  Response | Description |
 |:----------|:-------------:|:------:|:--------|
@@ -15,3 +16,12 @@ In order to make the API work, you have to send a message to the Agent with the 
 | deleteAll | -- |    OK/NOT OK: reason | Clears the map. |
 
 All objects can be found in [model](https://github.com/AiAUJI/MapsGUI/tree/master/src/model).
+
+## Getting callback information from the map
+
+The Response API will send a message to any interested party when a marker has been clicked and when a marker has been deleted. In order to get the messages the agent should register himself with type "Listener". A working demo can be found in [DemoListenerBehaviour](https://github.com/AiAUJI/MapsGUI/blob/master/src/agent/DemoListenerBehaviour.java)
+
+| Response | Response | Description |
+|:----------|:--------|
+| Clicked ID | The marker with id ID has been clicked and its information is being displayed. |
+| Deleted ID | The marker with id ID has been deleted from the map. |
