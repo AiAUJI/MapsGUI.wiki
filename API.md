@@ -6,7 +6,7 @@ In order to make the API work, you have to send a message to the Agent with the 
 | Content   |      Object      |  Response | Description |
 |:----------|:-------------:|:------:|:--------|
 | drawMarker |  Marker | OK/NOT OK: reason | Draws a given marker in the map. |
-| updateMarker |    Marker   |   OK/NOT OK: reason | NOT IMPLEMENTED |
+| updateMarker |    Marker   |   OK/NOT OK: reason | Updates a marker. |
 | deleteMarker | Marker |    OK/NOT OK: reason | Deletes a given marker from the map. |
 | drawRoute | Route |    OK/NOT OK: reason | Draws a given route in the map. |
 | deleteRoute | Route |   OK/NOT OK: reason | Deletes a given route from the map.|
