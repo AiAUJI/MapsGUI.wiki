@@ -10,7 +10,7 @@ In order to make the API work, you have to send a message to the Agent with the 
 | deleteMarker | Marker |    OK/NOT OK: reason | Deletes a given marker from the map. |
 | drawRoute | Route |    OK/NOT OK: reason | Draws a given route in the map. |
 | deleteRoute | Route |   OK/NOT OK: reason | Deletes a given route from the map.|
-| drawPolyline | Polyline |   OK/NOT OK: reason | Draws a given polyline in the Map |
+| drawPolyline | Polyline |   OK/NOT OK: reason | Draws a given polyline in the map. |
 | deleteMarkers | -- |    OK/NOT OK: reason | Deletes all markers from the map. |
 | deleteRoutes | -- |    OK/NOT OK: reason | Deletes all routes from the map. |
 | deleteAll | -- |    OK/NOT OK: reason | Clears the map. |
