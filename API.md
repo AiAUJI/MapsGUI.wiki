@@ -14,6 +14,9 @@ In order to make the API work, you have to send a message to the Agent with the 
 | deleteMarkers | -- |    OK/NOT OK: reason | Deletes all markers from the map. |
 | deleteRoutes | -- |    OK/NOT OK: reason | Deletes all routes from the map. |
 | deleteAll | -- |    OK/NOT OK: reason | Clears the map. |
+| addStringToLog1 | String (setContent) |    OK/NOT OK: reason | Adds the string to the upper logs panel. |
+| addStringToLog2 | String (setContent) |    OK/NOT OK: reason | Adds the string to the lower logs panel. |
+
 
 All objects can be found in [model](https://github.com/AiAUJI/MapsGUI/tree/master/src/model).
 
