@@ -16,6 +16,8 @@ In order to make the API work, you have to send a message to the Agent with the 
 | deleteAll | -- |    OK/NOT OK: reason | Clears the map. |
 | addStringToLog1 | String (setContent) |    OK/NOT OK: reason | Adds the string to the upper logs panel. |
 | addStringToLog2 | String (setContent) |    OK/NOT OK: reason | Adds the string to the lower logs panel. |
+| updateChartOne | Graph |    OK/NOT OK: reason | Updates left chart with the given data. |
+| updateChartTwo | Graph |    OK/NOT OK: reason | Updates right chart with the given data. |
 
 
 All objects can be found in [model](https://github.com/AiAUJI/MapsGUI/tree/master/src/model).
